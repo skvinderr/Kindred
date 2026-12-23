@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kindred · Morning care with Margaret</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="brand.svg">
+<script defer src="dialogue.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><nav><div class="logo"><img width="42" height="42" src="brand.svg" alt="">Kindred</div>
+<div class="links"><button id="brief"><i data-icon="book"></i>Scenario brief</button><span class="line"></span><button id="help"><i data-icon="help"></i>Get support</button></div></nav></header>
+<main>
+<section class="titlebar"><div><div class="overline">Care simulation</div><h1>Morning shower</h1></div>
+<div class="session"><span class="timer"><i data-icon="clock"></i><time id="timer">00:00</time></span><button id="end" class="end"><i data-icon="stop"></i>End session</button></div></section>
+<div class="grid">
+<section class="portrait" aria-label="Fictional resident"><img src="margaret.png" alt="Margaret in a blue cardigan sitting in her armchair">
+<div id="badge"><span></span><b>In session</b></div>
+<div class="name"><h2>Margaret<span>, 82</span></h2><div>Resident <span>•</span> Mild memory loss</div></div>
+</section>
+<section class="panel">
+<div class="bar"><h2>Conversation</h2><button class="sound" id="sound" aria-label="Mute voice replies" title="Mute voice replies"><i data-icon="volume"></i></button></div>
+<div class="thread" id="thread" role="log" aria-label="Conversation transcript"></div>
+<div class="input" id="input">
+<div id="status" role="status" hidden></div>
+<div id="voice">
+<div class="wavebox"><div class="wave"></div><button id="mic" aria-label="Tap to speak"><i data-icon="mic"></i></button><div class="wave"></div></div>
+<strong id="prompt">Tap to speak</strong>
+<button class="muted" id="type"><i data-icon="keys"></i>Type instead</button>
+</div>
+<form hidden id="form">
+<div class="compose"><textarea rows="2" aria-label="Your message" placeholder="Type your reply…" maxlength="500" id="msg"></textarea><button class="primary" id="send" disabled>Send</button></div>
+<button class="muted" type="button" id="speak"><i data-icon="mic"></i>Use microphone</button>
+</form>
+</div>
+</section>
+</div>
+<footer><i data-icon="shield"></i>Fictional practice scenario. Use made-up details only.</footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="contents"></div></dialog>
+</body></html>
